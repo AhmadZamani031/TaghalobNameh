@@ -21,7 +21,7 @@ HARD = ["girl_name", "boy_name", "surname", "city", "country", "food", "fruit", 
          "famous_people", "sport"]
 LEVELS = {"easy": (EASY, 3), "medium": (MEDIUM, 5), "hard": (HARD, 10)}
 FIELDS = ["initial_letter", "category_id", "term", "normalized_term", "definition",
-          "source_title", "source_publisher", "source_url", "source_accessed_at", "review_note"]
+          "source_title", "source_publisher", "source_url", "source_accessed_at", "review_note", "acceptance_tier"]
 LETTERS = list("ابتثجچحخدذرزژسشصضطظعغفقکگلمنوهی") # project-specific sequence; record order used as fallback
 
 def read_rows():

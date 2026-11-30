@@ -77,7 +77,8 @@
     "reviewed_at",
     "selection_status",
     "selection_note",
-    "assigned_levels"
+    "assigned_levels",
+    "acceptance_tier"
   ],
   "required_fields": [
     "id",
@@ -92,7 +93,8 @@
     "source_accessed_at",
     "research_batch_id",
     "selection_status",
-    "assigned_levels"
+    "assigned_levels",
+    "acceptance_tier"
   ],
   "field_definitions": {
     "id": "Stable unique record identifier",
@@ -114,7 +116,8 @@
     "reviewed_at": "Review date in YYYY-MM-DD format, or null if not reviewed",
     "selection_status": "selected or reserve; separate from lexical validation",
     "selection_note": "Selection rationale or reserve note",
-    "assigned_levels": "Semicolon-separated difficulty levels; authoritative for multi-level assignments"
+    "assigned_levels": "Semicolon-separated difficulty levels; authoritative for multi-level assignments",
+    "acceptance_tier": "green (fully acceptable), yellow (valid but uncommon/possibly disputed), red (borderline; only used when category is scarce and may be rejected). Independent from difficulty level."
   },
   "record_example": {
     "id": "ESF-ANIMAL-B-0001",
@@ -133,7 +136,8 @@
     "review_note": "نمونه ساختاری؛ برای انتشار تأیید نشده است.",
     "rejection_reason": "",
     "research_batch_id": "LETTER-ب",
-    "reviewed_at": ""
+    "reviewed_at": "",
+    "acceptance_tier": "green"
   },
   "selection_rules": {
     "easy_max_per_category": 3,
