@@ -5,8 +5,8 @@
 - کل بانک: ۴۴۵۴ رکورد؛ selected=۳۹۹۶.
 - status: approved=۱۱۰، provisionally_accepted=۳۰۳۴، needs_review=۱۰۴۱، rejected=۲۶۹.
 - Approved منتخب: ۷۷ green، ۳۳ yellow؛ red=۰. Approvedها تعریف و URL کامل دارند.
-- CSV و Vocabulary_Manager.xlsx دقیقاً ۴۴۵۴ رکورد داده و ۲۱ ستون دارند؛ تطبیق row-by-row موفق.
-- اعتبارسنجی ماشینی approved-selected: ۰ خطا در دسته/حرف/سطح/سقف/تکرار/metadata/Excel sync.
+- در نسخه محلی CSV و Vocabulary_Manager.xlsx دقیقاً ۴۴۵۴ رکورد داده و ۲۱ ستون دارند؛ تطبیق row-by-row موفق. به‌دلیل offline شدن Desktop Commander، این تغییرات هنوز به master CSV/Excel در GitHub push نشده‌اند؛ counts این گزارش snapshot محلی‌اند.
+- اعتبارسنجی ماشینی approved-selected در نسخه محلی: ۰ خطا در دسته/حرف/سطح/سقف/تکرار/metadata/Excel sync؛ commit/push به GitHub pending است.
 - Preflight خروجی پاسخ: آسان=۳۲، متوسط=۴۷، دشوار=۹۹. واژه‌های yellow با legend پذیرش پایین‌تر چاپ می‌شوند.
 - داوری کامل حرف «ث»: ۴۱ approved از ۴۲ selected؛ ۲۶ green و ۱۵ yellow.
 - داوری کامل حرف «ژ»: ۴۸ approved از ۴۸ selected؛ ۳۱ green و ۱۷ yellow. جست‌وجوی مجدد در میوه و اعضای بدن پاسخ‌های قابل دفاع بیشتری پیدا نکرد، به‌جز ژژونوم تخصصی (yellow).
