@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="105mm" height="148mm" viewBox="0 0 420 592">
+ <rect width="420" height="592" fill="#FFFDF8"/>
+ <rect x="18" y="18" width="384" height="556" rx="26" fill="#FFF6D9"/>
+ <rect x="18" y="18" width="384" height="20" rx="10" fill="#F2C94C"/>
+ <g transform="translate(95 92)">
+  <rect x="0" y="0" width="94" height="94" rx="18" fill="#F2C94C"/>
+  <rect x="108" y="0" width="94" height="94" rx="18" fill="#F2C94C"/>
+  <rect x="0" y="108" width="94" height="94" rx="18" fill="#C94C4C"/>
+  <rect x="108" y="108" width="94" height="94" rx="18" fill="#286A8D"/>
+  <g fill="#FFFDF8"><circle cx="47" cy="47" r="10"/><circle cx="155" cy="47" r="10"/><circle cx="47" cy="155" r="10"/><circle cx="155" cy="155" r="10"/></g>
+ </g>
+ <g text-anchor="middle" font-family="Vazirmatn,Estedad,sans-serif" fill="#263238">
+  <text x="210" y="344" font-size="29" font-weight="800">تقلب‌نامه</text>
+  <text x="210" y="391" font-size="43" font-weight="900">اسم و فامیل</text>
+  <text x="210" y="431" font-size="20" font-weight="500" fill="#58636A">راهنمای سریع پاسخ‌ها و ترفندهای بازی</text>
+ </g>
+ <rect x="95" y="465" width="230" height="54" rx="27" fill="#F2C94C"/>
+ <text x="210" y="500" text-anchor="middle" font-family="Vazirmatn,Estedad,sans-serif" font-size="28" font-weight="800" fill="#263238">متوسط</text>
+ <text x="210" y="548" text-anchor="middle" font-family="Vazirmatn,Estedad,sans-serif" font-size="15" fill="#5D4A12">مجموعه سه‌سطحی • نسخه طراحی اولیه</text>
+ </svg>

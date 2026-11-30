@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+  <rect width="1000" height="420" rx="36" fill="#FFFDF8"/>
+  <g transform="translate(95 86)">
+    <rect x="0" y="0" width="130" height="130" rx="26" fill="#2E7D50"/>
+    <rect x="145" y="0" width="130" height="130" rx="26" fill="#F2C94C"/>
+    <rect x="0" y="145" width="130" height="130" rx="26" fill="#C94C4C"/>
+    <rect x="145" y="145" width="130" height="130" rx="26" fill="#286A8D"/>
+    <g fill="#FFFDF8">
+      <circle cx="65" cy="65" r="13"/><circle cx="210" cy="65" r="13"/>
+      <circle cx="65" cy="210" r="13"/><circle cx="210" cy="210" r="13"/>
+    </g>
+    <g stroke="#FFFDF8" stroke-width="8" stroke-linecap="round">
+      <path d="M43 87h44M188 87h44M43 232h44M188 232h44"/>
+    </g>
+  </g>
+  <g fill="#263238" font-family="Vazirmatn, Estedad, sans-serif" text-anchor="end">
+    <text x="865" y="145" font-size="54" font-weight="800">تقلب‌نامه</text>
+    <text x="865" y="225" font-size="74" font-weight="900">اسم و فامیل</text>
+    <text x="865" y="285" font-size="29" font-weight="500" fill="#58636A">راهنمای سریع پاسخ‌ها و ترفندهای بازی</text>
+  </g>
+  <path d="M370 338h495" stroke="#E3E7E4" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#2E7D50"><circle cx="390" cy="338" r="9"/></g><g fill="#F2C94C"><circle cx="420" cy="338" r="9"/></g><g fill="#C94C4C"><circle cx="450" cy="338" r="9"/></g>
+</svg>
