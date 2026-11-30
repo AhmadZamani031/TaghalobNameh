@@ -30,6 +30,7 @@
 - T17 (ث)، T26 (ژ)، T32 (ظ): داوری و ثبت status تکمیل شد.
 - T21 (خ): فقط خرخره در این مرحله approved؛ بررسی کل حرف خ باز است.
 - T23 (ذ): پژوهش مجدد انجام شده و گزارش LETTER_DH_SOURCE_RESEARCH به GitHub اضافه شد؛ اعمال statusها و sync CSV/Excel پس از بازگشت Desktop Commander باقی است.
+- T30 (ض): پژوهش مجدد انجام شده و گزارش LETTER_DHAD_SOURCE_RESEARCH به GitHub اضافه شد؛ اعمال statusها و sync CSV/Excel پس از بازگشت Desktop Commander باقی است.
 - حروف دیگر هنوز نیازمند بررسی محتوا و source verification هستند.
 
 ## دروازه انتشار
