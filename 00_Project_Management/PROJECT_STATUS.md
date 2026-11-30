@@ -32,6 +32,7 @@
 - T23 (ذ): پژوهش مجدد انجام شده و گزارش LETTER_DH_SOURCE_RESEARCH به GitHub اضافه شد؛ اعمال statusها و sync CSV/Excel پس از بازگشت Desktop Commander باقی است.
 - T30 (ض): پژوهش مجدد انجام شده و گزارش LETTER_DHAD_SOURCE_RESEARCH به GitHub اضافه شد؛ اعمال statusها و sync CSV/Excel پس از بازگشت Desktop Commander باقی است.
 - T35 (غ): پژوهش مجدد انجام شده و گزارش LETTER_GH_SOURCE_RESEARCH به GitHub اضافه شد؛ اعمال statusها و sync CSV/Excel پس از بازگشت Desktop Commander باقی است.
+- T16 (ع): پژوهش مجدد انجام شده و گزارش LETTER_E_SOURCE_RESEARCH به GitHub اضافه شد؛ اعمال statusها و sync CSV/Excel پس از بازگشت Desktop Commander باقی است.
 - حروف دیگر هنوز نیازمند بررسی محتوا و source verification هستند.
 
 ## دروازه انتشار
